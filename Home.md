@@ -1,6 +1,8 @@
 **Welcome to the xrayanalysis wiki!**
 
-[How to GitHub](https://guides.github.com/activities/hello-world/)
+[Hello GitHub Guide](https://guides.github.com/activities/hello-world/)
+
+[Many More GitHub Guides ](https://guides.github.com)
 
 Here are some helpful links about xray software/analysis. 
 
