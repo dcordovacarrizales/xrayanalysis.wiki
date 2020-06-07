@@ -13,3 +13,5 @@ Here are some helpful links about xray software/analysis.
 [XRD Tools](https://buildmedia.readthedocs.org/media/pdf/xrdtools/stable/xrdtools.pdf)
 
 [XRD Tools Package](https://pypi.org/project/xrdtools/)
+
+[BeautifulSoup API](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
