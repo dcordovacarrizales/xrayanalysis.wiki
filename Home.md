@@ -15,3 +15,5 @@ Here are some helpful links about xray software/analysis.
 [XRD Tools Package](https://pypi.org/project/xrdtools/)
 
 [BeautifulSoup API](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
+
+### Data Fitting Resources
