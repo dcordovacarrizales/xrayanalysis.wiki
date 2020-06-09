@@ -18,3 +18,5 @@ Here are some helpful links about xray software/analysis.
 [BeautifulSoup API](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
 
 ### Data Fitting Resources
+
+[Intro to Gaussian Smoothing](https://matthew-brett.github.io/teaching/smoothing_intro.html)
