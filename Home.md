@@ -20,3 +20,5 @@ Here are some helpful links about xray software/analysis.
 ### Data Fitting Resources
 
 [Intro to Gaussian Smoothing](https://matthew-brett.github.io/teaching/smoothing_intro.html)
+
+[Overview of Smoothing Algorithms](http://terpconnect.umd.edu/~toh/spectrum/Smoothing.html)
