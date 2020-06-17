@@ -24,3 +24,5 @@ Here are some helpful links about xray software/analysis.
 [Overview of Smoothing Algorithms](http://terpconnect.umd.edu/~toh/spectrum/Smoothing.html)
 
 [Smoothing Algorithm pkg](https://lmfit.github.io/lmfit-py/builtin_models.html#pseudovoigtmodel)
+
+[PseudoVoigtModel] (https://docs.mantidproject.org/nightly/fitting/fitfunctions/PseudoVoigt.html)
