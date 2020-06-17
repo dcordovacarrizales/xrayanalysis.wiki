@@ -22,3 +22,5 @@ Here are some helpful links about xray software/analysis.
 [Intro to Gaussian Smoothing](https://matthew-brett.github.io/teaching/smoothing_intro.html)
 
 [Overview of Smoothing Algorithms](http://terpconnect.umd.edu/~toh/spectrum/Smoothing.html)
+
+[Smoothing Algorithm pkg](https://lmfit.github.io/lmfit-py/builtin_models.html#pseudovoigtmodel)
